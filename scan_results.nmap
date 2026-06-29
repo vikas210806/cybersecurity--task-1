@@ -1,0 +1,27 @@
+Starting Nmap 7.99 ( https://nmap.org ) at 2026-06-29 16:42 +0530
+Nmap scan report for 172.20.10.1
+Host is up (0.011s latency).
+Not shown: 996 closed tcp ports (reset)
+PORT      STATE SERVICE
+21/tcp    open  ftp
+53/tcp    open  domain
+49152/tcp open  unknown
+62078/tcp open  iphone-sync
+MAC Address: 8E:08:AA:0D:A3:64 (Unknown)
+
+Nmap scan report for 172.20.10.2
+Host is up (0.00025s latency).
+Not shown: 990 closed tcp ports (reset)
+PORT     STATE SERVICE
+135/tcp  open  msrpc
+139/tcp  open  netbios-ssn
+445/tcp  open  microsoft-ds
+902/tcp  open  iss-realsecure
+912/tcp  open  apex-mesh
+1521/tcp open  oracle
+2869/tcp open  icslap
+3306/tcp open  mysql
+6646/tcp open  unknown
+8080/tcp open  http-proxy
+
+Nmap done: 16 IP addresses (2 hosts up) scanned in 5.31 seconds
